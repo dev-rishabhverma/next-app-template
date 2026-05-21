@@ -1,36 +1,62 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Next App Template
+
+A simple Next.js 15 starter template for projects that need strong defaults
+without auth, database, payments, i18n, or product-specific scaffolding.
+
+## Stack
+
+- Next.js 15 App Router
+- React 19
+- TypeScript
+- Tailwind CSS 4
+- shadcn/ui preset
+- next-themes dark mode
+- T3 env with Zod validation
+- Prettier with Tailwind class sorting
+- ESLint with Next, TypeScript, accessibility, import sorting, and JSON rules
+- Husky, lint-staged, and Commitlint
+- Playwright smoke testing
+- GitHub Actions quality workflow
 
 ## Getting Started
 
-First, run the development server:
-
 ```bash
-npm run dev
-# or
-yarn dev
-# or
+pnpm install
+cp .env.example .env.local
 pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000).
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Scripts
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```bash
+pnpm dev
+pnpm build
+pnpm start
+pnpm check
+pnpm format
+pnpm lint
+pnpm typecheck
+pnpm e2e
+pnpm e2e:ui
+```
 
-## Learn More
+`pnpm check` runs formatting, linting, type checking, and a production build.
 
-To learn more about Next.js, take a look at the following resources:
+## Environment
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+`.env.example` contains the only required starter variable:
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+```bash
+NEXT_PUBLIC_APP_URL=http://localhost:3000
+```
 
-## Deploy on Vercel
+The template provides a default value so fresh installs build immediately. Set
+the variable in real deployments so sitemap, robots, and metadata URLs point at
+the correct origin.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## GitHub Template Setup
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+After pushing this repository to GitHub, enable **Settings → General → Template
+repository** so new apps can be created from it.
