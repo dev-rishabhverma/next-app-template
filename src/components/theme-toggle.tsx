@@ -3,8 +3,6 @@
 import { useTheme } from "next-themes"
 import { useEffect, useState } from "react"
 
-import { Button } from "@/components/ui/button"
-
 const themes = ["light", "dark", "system"] as const
 
 export function ThemeToggle() {
@@ -21,17 +19,15 @@ export function ThemeToggle() {
       aria-label="Theme"
     >
       {themes.map(option => (
-        <Button
+        <button
           key={option}
           type="button"
-          size="sm"
-          variant={mounted && theme === option ? "default" : "ghost"}
           aria-pressed={mounted && theme === option}
-          className="h-7 px-3 capitalize"
+          className="hover:bg-muted aria-pressed:bg-primary aria-pressed:text-primary-foreground h-7 rounded-sm px-3 text-xs font-medium capitalize transition-colors"
           onClick={() => setTheme(option)}
         >
           {option}
-        </Button>
+        </button>
       ))}
     </div>
   )

@@ -1,11 +1,9 @@
 import { ThemeToggle } from "@/components/theme-toggle"
-import { buttonVariants } from "@/components/ui/button"
-import { cn } from "@/lib/utils"
 
 const features = [
   "Next.js 15 App Router",
   "React 19 and TypeScript",
-  "Tailwind CSS 4 and shadcn/ui",
+  "Tailwind CSS 4",
   "Prettier, ESLint, Husky, and Commitlint",
   "T3 env with Zod validation",
   "Playwright smoke testing",
@@ -31,12 +29,12 @@ export default function Home() {
           </h1>
           <p className="text-muted-foreground max-w-2xl text-base leading-7 sm:text-lg">
             Start with the boring pieces already wired: App Router, Tailwind,
-            shadcn/ui, typed env vars, formatting, linting, git hooks, CI, and
-            e2e smoke testing.
+            typed env vars, formatting, linting, git hooks, CI, and e2e smoke
+            testing.
           </p>
           <div className="flex flex-col gap-3 sm:flex-row">
             <a
-              className={cn(buttonVariants({ size: "lg" }), "h-10 px-4")}
+              className="bg-primary text-primary-foreground hover:bg-primary/90 inline-flex h-10 items-center justify-center rounded-md px-4 text-sm font-medium transition-colors"
               href="https://nextjs.org/docs"
               target="_blank"
               rel="noreferrer"
@@ -44,15 +42,12 @@ export default function Home() {
               Next.js docs
             </a>
             <a
-              className={cn(
-                buttonVariants({ size: "lg", variant: "outline" }),
-                "h-10 px-4"
-              )}
-              href="https://ui.shadcn.com"
+              className="hover:bg-muted inline-flex h-10 items-center justify-center rounded-md border px-4 text-sm font-medium transition-colors"
+              href="https://tailwindcss.com/docs"
               target="_blank"
               rel="noreferrer"
             >
-              shadcn/ui
+              Tailwind docs
             </a>
           </div>
         </div>

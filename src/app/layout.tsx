@@ -5,7 +5,6 @@ import { Instrument_Sans, Space_Grotesk } from "next/font/google"
 
 import { ThemeProvider } from "@/components/theme-provider"
 import { env } from "@/env"
-import { cn } from "@/lib/utils"
 
 const instrumentSans = Instrument_Sans({
   display: "swap",
@@ -25,7 +24,7 @@ export const metadata: Metadata = {
     template: "%s | Next App Template",
   },
   description:
-    "A simple Next.js 15 starter template with TypeScript, Tailwind CSS 4, shadcn/ui, dark mode, env validation, and quality tooling.",
+    "A simple Next.js 15 starter template with TypeScript, Tailwind CSS 4, dark mode, env validation, and quality tooling.",
   metadataBase: new URL(env.NEXT_PUBLIC_APP_URL),
   openGraph: {
     title: "Next App Template",
@@ -50,7 +49,7 @@ export default function RootLayout({
     <html
       lang="en"
       suppressHydrationWarning
-      className={cn(instrumentSans.variable, spaceGroteskHeading.variable)}
+      className={`${instrumentSans.variable} ${spaceGroteskHeading.variable}`}
     >
       <body className="bg-background text-foreground min-h-svh font-sans antialiased">
         <ThemeProvider

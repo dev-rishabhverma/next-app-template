@@ -9,7 +9,6 @@ without auth, database, payments, i18n, or product-specific scaffolding.
 - React 19
 - TypeScript
 - Tailwind CSS 4
-- shadcn/ui preset
 - next-themes dark mode
 - T3 env with Zod validation
 - Prettier with Tailwind class sorting
