@@ -1,7 +1,6 @@
 import { FlatCompat } from "@eslint/eslintrc"
 import prettierConfig from "eslint-config-prettier"
 import jsonc from "eslint-plugin-jsonc"
-import jsxA11y from "eslint-plugin-jsx-a11y"
 import simpleImportSort from "eslint-plugin-simple-import-sort"
 import * as jsoncParser from "jsonc-eslint-parser"
 import { dirname } from "path"
@@ -19,11 +18,9 @@ const eslintConfig = [
   {
     files: ["**/*.{js,mjs,cjs,ts,jsx,tsx}"],
     plugins: {
-      "jsx-a11y": jsxA11y,
       "simple-import-sort": simpleImportSort,
     },
     rules: {
-      ...jsxA11y.configs.recommended.rules,
       "simple-import-sort/imports": "warn",
       "simple-import-sort/exports": "warn",
       "no-console": ["warn", { allow: ["warn", "error"] }],

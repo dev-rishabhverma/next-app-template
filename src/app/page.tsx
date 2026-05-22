@@ -1,3 +1,5 @@
+import Image from "next/image"
+
 import { ThemeToggle } from "@/components/theme-toggle"
 
 const features = [
@@ -13,9 +15,19 @@ export default function Home() {
   return (
     <main className="mx-auto flex min-h-svh w-full max-w-5xl flex-col px-6 py-6 sm:px-8 lg:px-10">
       <header className="flex items-center justify-between gap-4">
-        <p className="text-muted-foreground text-sm font-medium">
-          next-app-template
-        </p>
+        <div className="flex items-center gap-3">
+          <Image
+            alt="Next App Template logo"
+            className="dark:invert"
+            height={32}
+            priority
+            src="/logo.svg"
+            width={32}
+          />
+          <p className="text-muted-foreground text-sm font-medium">
+            next-app-template
+          </p>
+        </div>
         <ThemeToggle />
       </header>
 
@@ -36,16 +48,16 @@ export default function Home() {
             <a
               className="bg-primary text-primary-foreground hover:bg-primary/90 inline-flex h-10 items-center justify-center rounded-md px-4 text-sm font-medium transition-colors"
               href="https://nextjs.org/docs"
+              rel="noopener noreferrer"
               target="_blank"
-              rel="noreferrer"
             >
               Next.js docs
             </a>
             <a
               className="hover:bg-muted inline-flex h-10 items-center justify-center rounded-md border px-4 text-sm font-medium transition-colors"
               href="https://tailwindcss.com/docs"
+              rel="noopener noreferrer"
               target="_blank"
-              rel="noreferrer"
             >
               Tailwind docs
             </a>
